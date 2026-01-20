@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'DemoAlexSDK'
-  s.version          = '1.0.10'
+  s.version          = '1.0.11'
   s.summary          = 'Demo SDK - iOS SDK'
 
   s.description      = <<-DESC
