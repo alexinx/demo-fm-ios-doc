@@ -18,11 +18,11 @@
 		</data>
 		<key>Modules/DemoAlexSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		LyisUm6FfGQW84EHVVA56WrTKHI=
+		N9vFKgdxCuUPYXXnuG3SwSACipU=
 		</data>
 		<key>Modules/DemoAlexSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		Hfudse6z506sfFlRocBu08L/sWs=
+		Jp3QcAuURq2WR9TUXqUfGv0pJG8=
 		</data>
 		<key>Modules/DemoAlexSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/DemoAlexSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/Rh67MnFEhytIkAifDIS0M4IneU=
+		SpugGlYPgqP+jkH1+yeZD2HztrA=
 		</data>
 		<key>Modules/DemoAlexSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Modules/DemoAlexSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vlQtbqnIicIivO9YmoaBPOxhZD8=
+		Uma5uezG5a6fQq+cY15BMisgO7A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -97,22 +97,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			LyisUm6FfGQW84EHVVA56WrTKHI=
+			N9vFKgdxCuUPYXXnuG3SwSACipU=
 			</data>
 			<key>hash2</key>
 			<data>
-			Uw1lJcXVCL+YTUkUJU+KymptoCikqPWDY47jLNGT/hE=
+			KOpu4c5TNVCTAIx8aJETY0RudhpopELPYfYdZocsw40=
 			</data>
 		</dict>
 		<key>Modules/DemoAlexSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Hfudse6z506sfFlRocBu08L/sWs=
+			Jp3QcAuURq2WR9TUXqUfGv0pJG8=
 			</data>
 			<key>hash2</key>
 			<data>
-			pwnOKbOJzUIO8Sba4o+btpjREbcUGIjYIue5GSR1Zq0=
+			hz2zPraOZ39DYLEu6SLp2DP8iknfVUkNvOX2IPSj5t4=
 			</data>
 		</dict>
 		<key>Modules/DemoAlexSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -163,11 +163,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			/Rh67MnFEhytIkAifDIS0M4IneU=
+			SpugGlYPgqP+jkH1+yeZD2HztrA=
 			</data>
 			<key>hash2</key>
 			<data>
-			TPDHzYXV9iqPpXhXf/aFukDmr4vsUC7mbMiTcp3Vc5k=
+			cUbxZ4tNl909nrRO5TW9f7ZR41MqgReI/U5ypW9gi48=
 			</data>
 		</dict>
 		<key>Modules/DemoAlexSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -218,11 +218,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			vlQtbqnIicIivO9YmoaBPOxhZD8=
+			Uma5uezG5a6fQq+cY15BMisgO7A=
 			</data>
 			<key>hash2</key>
 			<data>
-			tl1zHHQlfUzxAapMQuZ3Tj3Lo+F7FrCY1YmEva47WOA=
+			BEPC68PIoA4qTYRWYoOxxuWCyDitfCaFMimg7PLkUiU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
